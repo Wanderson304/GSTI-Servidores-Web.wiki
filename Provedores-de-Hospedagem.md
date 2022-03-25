@@ -31,3 +31,6 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 
 **Outros**
 
+[O que é VPS? Como usar VPS para Robôs em Operações Day Trade + VPS GRATUITA](https://www.youtube.com/watch?v=xETcDqyfjgo) <br>
+[Como Usar Uma VPS ✅ Como Criar Uma VPS | Como Funciona Um Servidor VPS | Aula Completa 2021](https://www.youtube.com/watch?v=tP2IbskUZC0) <br>
+
