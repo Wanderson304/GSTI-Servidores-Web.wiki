@@ -9,17 +9,23 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Overview do hPanel da Hostinger: Tudo o que você precisa saber [Passo a passo]](https://www.youtube.com/watch?v=R64fuwvMOLE) <br>
 []() <br>
 
-**Outro provedor**
+**Locaweb**
+
+[Doc locaweb](https://ajuda.locaweb.com.br/) <br>
 
 [??????]() <br>
 [??????]() <br>
 
 **Outro provedor**
 
+[Doc ???]() <br>
+
 [??????]() <br>
 [??????]() <br>
 
 **Outro provedor**
+
+[Doc ???]() <br>
 
 [??????]() <br>
 [??????]() <br>
