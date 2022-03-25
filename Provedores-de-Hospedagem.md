@@ -1,5 +1,7 @@
 **Provedores de Hospedagem**
 
+Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3.0-DNS-e-Hospedagem) <br>
+
 **Hostinger**
 
 [Doc hpanel](https://www.hostinger.com.br/tutoriais/tutorial-cpanel-completo) <br>
