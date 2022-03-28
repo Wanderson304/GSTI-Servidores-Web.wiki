@@ -8,6 +8,7 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 
 [Overview do hPanel da Hostinger: Tudo o que você precisa saber [Passo a passo]](https://www.youtube.com/watch?v=R64fuwvMOLE) <br>
 [Como instalar SSL no cPanel](https://www.hostinger.com.br/tutoriais/como-instalar-ssl-no-cpanel) <br>
+[How to install my Lifetime SSL at Hostinger?](https://support.hostinger.com/en/articles/1583258-how-to-install-my-lifetime-ssl-at-hostinger?_ga=2.102580353.1022771322.1648503325-2063278708.1648218103) <br>
 
 **Locaweb**
 
