@@ -1,9 +1,17 @@
 **Provedores de Domínio**
 
-**Housting**
+**Hostinger**
+
+[?????]() <br>
 
 **GoDaddy**
 
-**RegistroBR*
+[?????]() <br>
+
+**RegistroBR**
+
+[?????]() <br>
 
 **AWS Rout 53**
+
+[?????]() <br>
