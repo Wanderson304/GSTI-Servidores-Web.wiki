@@ -29,7 +29,9 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Doc HostGator](https://suporte.hostgator.com.br/hc/pt-br) <br>
 
 [Guia de Início em sua Hospedagem - Aulão da HostGator para novos clientes](https://www.youtube.com/watch?v=CssJtzXhVzc) <br>
+[Como Criar um Site Fantástico com o Criador de Sites da HostGator](https://www.youtube.com/watch?v=kpXkcfKtvjw) <br>
 [Curso de Hospedagem HostGator](https://www.youtube.com/watch?v=gxL4ksZtTqc&list=PL2P_2cs0GMys8cz0sMOoyIvZf_KsYJ_7B) <br>
+[Curso Completo Hospedagem e Domínio](https://www.youtube.com/watch?v=cpYszUfrN7c&list=PL2P_2cs0GMyve98IQ3uWOkoCi8eJkroSi) <br>
 
 **Outros**
 
