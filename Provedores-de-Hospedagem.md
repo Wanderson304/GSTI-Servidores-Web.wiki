@@ -28,8 +28,8 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 
 [Doc HostGator](https://suporte.hostgator.com.br/hc/pt-br) <br>
 
-[??????]() <br>
-[??????]() <br>
+[Guia de Início em sua Hospedagem - Aulão da HostGator para novos clientes](https://www.youtube.com/watch?v=CssJtzXhVzc) <br>
+[Curso de Hospedagem HostGator](https://www.youtube.com/watch?v=gxL4ksZtTqc&list=PL2P_2cs0GMys8cz0sMOoyIvZf_KsYJ_7B) <br>
 
 **Outros**
 
