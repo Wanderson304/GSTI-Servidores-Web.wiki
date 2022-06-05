@@ -44,7 +44,10 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 
 [Doc Heroku](https://devcenter.heroku.com/) <br>
 
-[???????]() <br>
+[Getting Started on Heroku with Python](https://devcenter.heroku.com/articles/getting-started-with-python) <br>
+[Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs) <br>
+[The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) <br>
+[Deploying with Git](https://devcenter.heroku.com/articles/git) <br>
 
 **Outros**
 
