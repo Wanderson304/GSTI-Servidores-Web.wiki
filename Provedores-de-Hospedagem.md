@@ -10,6 +10,11 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Como instalar SSL no cPanel](https://www.hostinger.com.br/tutoriais/como-instalar-ssl-no-cpanel) <br>
 [How to install my Lifetime SSL at Hostinger?](https://support.hostinger.com/en/articles/1583258-how-to-install-my-lifetime-ssl-at-hostinger?_ga=2.102580353.1022771322.1648503325-2063278708.1648218103) <br>
 
+**_Outros_**
+
+[Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
+[Como Usar Uma Vps - P/ Hospedar Bots Discord/Telegram/Web/Outros](https://www.youtube.com/watch?v=oBQQEMQiBMA) <br>
+
 **Locaweb**
 
 [Doc locaweb](https://ajuda.locaweb.com.br/) <br>
@@ -17,12 +22,16 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [??????]() <br>
 [??????]() <br>
 
+**_Outros_**
+
 **UolHost**
 
 [Doc ???](https://faq.uolhost.uol.com.br/) <br>
 
 [??????]() <br>
 [??????]() <br>
+
+**_Outros_**
 
 **HostGator**
 
@@ -40,6 +49,8 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
 [?????]() <br>
 
+**_Outros_**
+
 **Heroku**
 
 [Doc Heroku](https://devcenter.heroku.com/) <br>
@@ -49,6 +60,8 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) <br>
 [Deploying with Git](https://devcenter.heroku.com/articles/git) <br>
 
+
+=============================================================================================== <br>
 **Outros**
 
 [O que é VPS? Como usar VPS para Robôs em Operações Day Trade + VPS GRATUITA](https://www.youtube.com/watch?v=xETcDqyfjgo) <br>
