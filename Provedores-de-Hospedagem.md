@@ -14,6 +14,7 @@ _Outros_
 
 [Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
 [Como Usar Uma Vps - P/ Hospedar Bots Discord/Telegram/Web/Outros](https://www.youtube.com/watch?v=oBQQEMQiBMA) <br>
+[Como Instalar Apache na VPS - Hostinger Brasil](https://www.youtube.com/watch?v=BuJEDB5hCKw) <br>
 
 **Locaweb**
 
