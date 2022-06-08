@@ -9,12 +9,14 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Overview do hPanel da Hostinger: Tudo o que você precisa saber [Passo a passo]](https://www.youtube.com/watch?v=R64fuwvMOLE) <br>
 [Como instalar SSL no cPanel](https://www.hostinger.com.br/tutoriais/como-instalar-ssl-no-cpanel) <br>
 [How to install my Lifetime SSL at Hostinger?](https://support.hostinger.com/en/articles/1583258-how-to-install-my-lifetime-ssl-at-hostinger?_ga=2.102580353.1022771322.1648503325-2063278708.1648218103) <br>
+[Como Colocar um Site no Ar ☁️ (2022) Hostinger Brasil](https://www.youtube.com/watch?v=3_bWVGv9Iho) <br>
 
 _Outros_
 
 [Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
 [Como Usar Uma Vps - P/ Hospedar Bots Discord/Telegram/Web/Outros](https://www.youtube.com/watch?v=oBQQEMQiBMA) <br>
 [Como Instalar Apache na VPS - Hostinger Brasil](https://www.youtube.com/watch?v=BuJEDB5hCKw) <br>
+[Qual Hospedagem Cloud escolher? Hostinger vale a pena? Review completo](https://www.youtube.com/watch?v=Zkv4qIbGRyA) <br>
 
 **Locaweb**
 
