@@ -61,7 +61,7 @@ Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3
 [Deploying with Git](https://devcenter.heroku.com/articles/git) <br>
 
 
-=============================================================================================== <br>
+================================================================================<br>
 **Outros**
 
 [O que é VPS? Como usar VPS para Robôs em Operações Day Trade + VPS GRATUITA](https://www.youtube.com/watch?v=xETcDqyfjgo) <br>
