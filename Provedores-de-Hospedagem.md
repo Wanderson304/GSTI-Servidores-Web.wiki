@@ -17,6 +17,7 @@ _Outros_
 [Como Usar Uma Vps - P/ Hospedar Bots Discord/Telegram/Web/Outros](https://www.youtube.com/watch?v=oBQQEMQiBMA) <br>
 [Como Instalar Apache na VPS - Hostinger Brasil](https://www.youtube.com/watch?v=BuJEDB5hCKw) <br>
 [Qual Hospedagem Cloud escolher? Hostinger vale a pena? Review completo](https://www.youtube.com/watch?v=Zkv4qIbGRyA) <br>
+[**Como fazer backup ou restaurar meu servidor VPS?**](https://www.youtube.com/watch?v=_imMNCUQ6uA&list=PLZO_SqCI6cXa2kqP-q7je-BEmhcA3ybVo) <br>
 
 **Locaweb**
 
