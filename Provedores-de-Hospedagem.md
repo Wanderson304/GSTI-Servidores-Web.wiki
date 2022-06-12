@@ -2,6 +2,8 @@
 
 Associado a [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3.0-DNS-e-Hospedagem) <br>
 
+[[Associado a]] [Gestão de VPS](https://github.com/Wanderson304/GST-Gest-o-de-VPs/wiki/Geral) <br>
+
 **Hostinger**
 
 [Doc hpanel](https://www.hostinger.com.br/tutoriais/tutorial-cpanel-completo) <br>
