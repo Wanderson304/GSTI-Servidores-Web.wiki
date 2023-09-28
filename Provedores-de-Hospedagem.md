@@ -47,6 +47,9 @@ _Outros_
 [Curso de Hospedagem HostGator](https://www.youtube.com/watch?v=gxL4ksZtTqc&list=PL2P_2cs0GMys8cz0sMOoyIvZf_KsYJ_7B) <br>
 [Curso Completo Hospedagem e Domínio](https://www.youtube.com/watch?v=cpYszUfrN7c&list=PL2P_2cs0GMyve98IQ3uWOkoCi8eJkroSi) <br>
 
+[Cron Job: Guia completo para automatizar tarefas](https://www.hostgator.com.br/blog/cron-job-guia-completo-para-automatizar-tarefas/) <br>
+[Como gerenciar um trabalho Cron](https://suporte.hostgator.com.br/hc/pt-br/articles/115000570554-Como-gerenciar-um-trabalho-Cron) <br>
+
 **Umble**
 
 [Doc Umbler](https://help.umbler.com/hc/pt-br) <br>
