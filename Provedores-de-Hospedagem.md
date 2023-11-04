@@ -24,7 +24,7 @@ _cPanel Fundamentals_
 [WHM (CPanel) Original Setup Walkthrough](https://www.youtube.com/watch?v=GjLeFu_tdR8) <br>
 [cPanel Mastery Course - 2022 (Full Tutorial)](https://www.youtube.com/watch?v=b1TfeJbU9I0) <br>
 
-Tente realizar a certificação **cPanel & WHM → Administration Tier 1**
+Tente realizar a certificação **[[cPanel & WHM → Administration Tier 1]]**
 
 _cPanel Professional_
 
