@@ -31,6 +31,7 @@ _cPanel Professional_
 [Dominando el cpanel Hosting de Nuestro Proveedor de Servicio](https://www.udemy.com/course/dominando-el-cpanel-hosting-web-de-nuestro-proveedor-de-servicio/) <br>
 [Creating a cPanel & WHM instance using Microsoft Azure](https://www.udemy.com/course/cpanel-microsoft-azure/) <br>
 [Creating a cPanel Instance using Amazon AWS](https://www.udemy.com/course/cpanel-and-aws/) <br>
+[Mastering cPanel - Manage Hosting for Yourself and Clients](https://www.udemy.com/course/mastering-cpanel-manage-hosting-for-yourself-and-clients/) <br>
 [Curso cPanel Professional Certification Exam (CPP) (T299)](https://exams.cpanel.net/catalog/info/id:228?_ga=2.38454817.364766563.1699077528-939092290.1693617975) <br>
 
 
