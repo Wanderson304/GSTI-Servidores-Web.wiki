@@ -13,6 +13,9 @@
 [Como Colocar um Site no Ar ☁️ (2022) Hostinger Brasil](https://www.youtube.com/watch?v=3_bWVGv9Iho) <br>
 [WHMCS](https://whmcs.com.ua/demo/?language=english) - [[Gestão e Automação de hospedagem]] <br>
 
+[Descobrindo o cPanel Hostigator](https://www.hostgator.com.br/academy/curso-descobrindo-cpanel) <br>
+[Gerencie sua Hospedagem com o cPanel](https://academy.hostgator.com.br/public/products/2c9b775b-a693-440b-b0fe-4aad29510037) - OK <br>
+
 _Outros (VPS)_
 
 [Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
