@@ -3,20 +3,9 @@
 [[Associado a]] [DNS e Hospedagem](https://github.com/Wanderson304/GSTI-Redes/wiki/3.0-DNS-e-Hospedagem) <br>
 [[Associado a]] [Gestão de VPS](https://github.com/Wanderson304/GST-Gest-o-de-VPs/wiki/Geral) <br>
 
-**Hostinger**
+**Formação cPanel**
 
 [Doc hpanel](https://www.hostinger.com.br/tutoriais/tutorial-cpanel-completo) <br>
-
-[Overview do hPanel da Hostinger: Tudo o que você precisa saber [Passo a passo]](https://www.youtube.com/watch?v=R64fuwvMOLE) <br>
-[Como instalar SSL no cPanel](https://www.hostinger.com.br/tutoriais/como-instalar-ssl-no-cpanel) <br>
-[How to install my Lifetime SSL at Hostinger?](https://support.hostinger.com/en/articles/1583258-how-to-install-my-lifetime-ssl-at-hostinger?_ga=2.102580353.1022771322.1648503325-2063278708.1648218103) <br>
-[Como Colocar um Site no Ar ☁️ (2022) Hostinger Brasil](https://www.youtube.com/watch?v=3_bWVGv9Iho) <br>
-[WHMCS](https://whmcs.com.ua/demo/?language=english) - [[Gestão e Automação de hospedagem]] <br>
-
-[Descobrindo o cPanel Hostigator](https://www.hostgator.com.br/academy/curso-descobrindo-cpanel) <br>
-[Gerencie sua Hospedagem com o cPanel](https://academy.hostgator.com.br/public/products/2c9b775b-a693-440b-b0fe-4aad29510037) - OK <br>
-
-**Formação cPanel**
 
 _cPanel Fundamentals_
 
@@ -36,6 +25,21 @@ _cPanel Professional_
 
 
 Tente realizar a certificação **[[cPanel & WHM → Administration Tier 2]]**
+
+
+**Hostinger**
+
+[Doc hpanel](https://www.hostinger.com.br/tutoriais/tutorial-cpanel-completo) <br>
+
+[Overview do hPanel da Hostinger: Tudo o que você precisa saber [Passo a passo]](https://www.youtube.com/watch?v=R64fuwvMOLE) <br>
+[Como instalar SSL no cPanel](https://www.hostinger.com.br/tutoriais/como-instalar-ssl-no-cpanel) <br>
+[How to install my Lifetime SSL at Hostinger?](https://support.hostinger.com/en/articles/1583258-how-to-install-my-lifetime-ssl-at-hostinger?_ga=2.102580353.1022771322.1648503325-2063278708.1648218103) <br>
+[Como Colocar um Site no Ar ☁️ (2022) Hostinger Brasil](https://www.youtube.com/watch?v=3_bWVGv9Iho) <br>
+[WHMCS](https://whmcs.com.ua/demo/?language=english) - [[Gestão e Automação de hospedagem]] <br>
+
+[Descobrindo o cPanel Hostigator](https://www.hostgator.com.br/academy/curso-descobrindo-cpanel) <br>
+[Gerencie sua Hospedagem com o cPanel](https://academy.hostgator.com.br/public/products/2c9b775b-a693-440b-b0fe-4aad29510037) - OK <br>
+
 
 _Outros (VPS)_
 
