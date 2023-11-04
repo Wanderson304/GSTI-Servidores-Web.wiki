@@ -16,6 +16,24 @@
 [Descobrindo o cPanel Hostigator](https://www.hostgator.com.br/academy/curso-descobrindo-cpanel) <br>
 [Gerencie sua Hospedagem com o cPanel](https://academy.hostgator.com.br/public/products/2c9b775b-a693-440b-b0fe-4aad29510037) - OK <br>
 
+**Formação cPanel**
+
+_cPanel Fundamentals_
+
+[Curso cPanel & Webhosting Fundamentals (CP001)](https://exams.cpanel.net/catalog/info/id:223?_ga=2.134983155.364766563.1699077528-939092290.1693617975) <br>
+[]() <br>
+[]() <br>
+
+Tente realizar a certificação **cPanel & WHM → Administration Tier 1**
+
+_cPanel Professional_
+
+[Curso cPanel Professional Certification Exam (CPP) (T299)]() <br>
+[]() <br>
+[]() <br>
+
+Tente realizar a certificação **cPanel & WHM → Administration Tier 2**
+
 _Outros (VPS)_
 
 [Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
