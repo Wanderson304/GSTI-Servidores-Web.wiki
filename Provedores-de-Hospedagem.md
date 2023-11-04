@@ -21,12 +21,16 @@
 _cPanel Fundamentals_
 
 [Curso cPanel & Webhosting Fundamentals (CP001)](https://exams.cpanel.net/catalog/info/id:223?_ga=2.134983155.364766563.1699077528-939092290.1693617975) <br>
+[WHM (CPanel) Original Setup Walkthrough](https://www.youtube.com/watch?v=GjLeFu_tdR8)
+[cPanel Mastery Course - 2022 (Full Tutorial)](https://www.youtube.com/watch?v=b1TfeJbU9I0) <br>
 
 Tente realizar a certificação **cPanel & WHM → Administration Tier 1**
 
 _cPanel Professional_
 
 [Curso cPanel Professional Certification Exam (CPP) (T299)]() <br>
+[????]() <br>
+[????]() <br>
 
 Tente realizar a certificação **cPanel & WHM → Administration Tier 2**
 
