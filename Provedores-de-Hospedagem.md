@@ -13,7 +13,7 @@
 [Como Colocar um Site no Ar ☁️ (2022) Hostinger Brasil](https://www.youtube.com/watch?v=3_bWVGv9Iho) <br>
 [WHMCS](https://whmcs.com.ua/demo/?language=english) - [[Gestão e Automação de hospedagem]] <br>
 
-_Outros_
+_Outros (VPS)_
 
 [Cinfigurações Básicas VPS Hostinger](https://www.youtube.com/watch?v=lTW8Pv4iIYA) <br>
 [Como Usar Uma Vps - P/ Hospedar Bots Discord/Telegram/Web/Outros](https://www.youtube.com/watch?v=oBQQEMQiBMA) <br>
