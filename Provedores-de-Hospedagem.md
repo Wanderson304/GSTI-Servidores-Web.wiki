@@ -32,7 +32,7 @@ _cPanel Professional_
 [????]() <br>
 [????]() <br>
 
-Tente realizar a certificação [[**cPanel & WHM → Administration Tier 2**]]
+Tente realizar a certificação **[[cPanel & WHM → Administration Tier 2]]**
 
 _Outros (VPS)_
 
