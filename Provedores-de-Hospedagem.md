@@ -54,6 +54,7 @@ _Outros_
 
 [Cron Job: Guia completo para automatizar tarefas](https://www.hostgator.com.br/blog/cron-job-guia-completo-para-automatizar-tarefas/) <br>
 [Como gerenciar um trabalho Cron](https://suporte.hostgator.com.br/hc/pt-br/articles/115000570554-Como-gerenciar-um-trabalho-Cron) <br>
+[Como Adicionar NOVO DOMÍNIO na Hostgator | Atualizado 2026](https://www.youtube.com/watch?v=7N7O9aM4yUA) - [BASE]] <br>
 
 **Umble**
 
